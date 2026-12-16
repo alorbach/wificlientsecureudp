@@ -1,0 +1,25 @@
+LICENSE.txt
+  s_3241cc2023e849::t_bd8f30a3138420 1-2,4-7,9-11,13,15-18,20-25,27-33,35-38,40-46,48-50,52-57,59-64,66-504
+LICENSES/Apache-2.0.txt
+  s_3241cc2023e849::t_bd8f30a3138420 1-202
+library.json
+  s_3241cc2023e849::t_bd8f30a3138420 17
+README.md
+  s_3241cc2023e849::t_bd8f30a3138420 4,307-312
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "18f6575ce7354be9c9a6a2d00127461784966315",
+  "prompts": {},
+  "sessions": {
+    "s_3241cc2023e849": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3657c93d-0b74-401d-86a9-8cceec1b6882",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Andre Lorbach <alorbach@adiscon.com>"
+    }
+  }
+}
