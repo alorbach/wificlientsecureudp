@@ -1,6 +1,6 @@
 # WiFiClientSecureUdp
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/alorbach/wificlientsecureudp)
+[![Version](https://img.shields.io/badge/version-1.0.1-blue.svg)](https://github.com/alorbach/wificlientsecureudp)
 [![License](https://img.shields.io/badge/license-LGPL--2.1--or--later-green.svg)](LICENSE.txt)
 [![Platform](https://img.shields.io/badge/platform-ESP32-orange.svg)](https://www.espressif.com/en/products/socs/esp32)
 
@@ -46,14 +46,14 @@ Add to your `platformio.ini`:
 
 ```ini
 lib_deps =
-    alorbach/WiFiClientSecureUdp@^1.0.0
+    alorbach/WiFiClientSecureUdp@^1.0.1
 ```
 
 or pin the Git tag directly:
 
 ```ini
 lib_deps =
-    https://github.com/alorbach/wificlientsecureudp.git#1.0.0
+    https://github.com/alorbach/wificlientsecureudp.git#1.0.1
 ```
 
 ### ESP32 SDK Configuration

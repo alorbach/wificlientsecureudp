@@ -1,6 +1,6 @@
 {
   "name": "WiFiClientSecureUdp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Secure UDP client library for ESP32 with DTLS support using mbedTLS. Supports root CA, client certificate and pre-shared key (PSK) authentication.",
   "keywords": "dtls, udp, tls, mbedtls, psk, secure, wifi, esp32",
   "repository": {
