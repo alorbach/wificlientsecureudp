@@ -1,7 +1,7 @@
 # WiFiClientSecureUdp
 
 [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/alorbach/wificlientsecureudp)
-[![License](https://img.shields.io/badge/license-BSD--3--Clause-green.svg)](LICENSE.txt)
+[![License](https://img.shields.io/badge/license-LGPL--2.1--or--later-green.svg)](LICENSE.txt)
 [![Platform](https://img.shields.io/badge/platform-ESP32-orange.svg)](https://www.espressif.com/en/products/socs/esp32)
 
 A secure UDP client library for ESP32 that implements DTLS (Datagram Transport Layer Security) using mbedTLS. This library provides encrypted and authenticated UDP communication, making it ideal for IoT applications requiring secure datagram transport.
@@ -304,7 +304,12 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This library is licensed under the BSD 3-Clause License. See [LICENSE.txt](LICENSE.txt) for details.
+This library is a fork of `WiFiClientSecure` from the [ESP32 Arduino Core](https://github.com/espressif/arduino-esp32) and keeps the licenses of the original code:
+
+- `src/WiFiClientSecureUdp.cpp`, `src/WiFiClientSecureUdp.h` and the library as a whole: **GNU Lesser General Public License v2.1 or later**. See [LICENSE.txt](LICENSE.txt).
+- `src/ssl_client_udp.cpp`, `src/ssl_client_udp.h`: **Apache License 2.0**, as in the original `ssl_client`. See [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt).
+
+Earlier versions of this repository stated BSD-3-Clause. The license information now matches the licenses of the original code.
 
 ## Credits
 

@@ -14,7 +14,7 @@
       "maintainer": true
     }
   ],
-  "license": "BSD-3-Clause",
+  "license": "LGPL-2.1-or-later AND Apache-2.0",
   "homepage": "https://github.com/alorbach/wificlientsecureudp",
   "frameworks": "arduino",
   "platforms": "espressif32",
